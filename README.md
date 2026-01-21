@@ -26,12 +26,12 @@ An advanced computer vision application that detects football elements (players,
 
 ## ⚙️ Setup
 
-⚠️ **Important: Model Weights Required**
+## ⚙️ Setup
 
-The application expects a trained YOLO model file at this specific path:
+The application uses a trained YOLOv11 model. Ensure the model weights file is present at:
 `weight/bestt.pt`
 
-Please ensure you place your trained `.pt` file in a `weight` directory in the project root before running the app. You can train your own model using the provided notebook `FOOTBALL_DETECTION_FINAL_PROJECT.ipynb`.
+*Note: You can train the model from scratch using the provided notebook `FOOTBALL_DETECTION_FINAL_PROJECT.ipynb`.*
 
 ## 🖥️ Usage
 
